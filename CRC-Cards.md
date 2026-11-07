@@ -1,1 +1,7 @@
-[CRC-Cards.md](https://github.com/user-attachments/files/34509190/CRC-Cards.md)
+Class: Patient
+***********************
+Superclass: None
+***********************
+Responsibilities
+*********************************************************
+1. Contain the patient's personal information (name, age).
